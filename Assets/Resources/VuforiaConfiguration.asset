@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -2067402452, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: VuforiaConfiguration
+  m_EditorClassIdentifier: Vuforia.UnityExtensions.dll::Vuforia.VuforiaConfiguration
+  vuforia:
+    vuforiaLicenseKey: ATLbKW3/////AAABmYP+G+YlyEyqjN2gST9t/bSCYuY/qEX25HMe1yWqWmb4ulL7+NmsjUs6Hvea6J0JJy05zgMfUB/aROzPeJurJ4JcmBrRcjeoT1J4irwBPiy5GmTlCIR4FG30wLSLFSlOj9I1PBWq+vOwVu0dvADe+tQexK2iFqqvcYuxsKf0BKybZSb5fhnsXQSo05UvkQ7fcO9eLOMuZYIHO8tA/5Dd0OVnjCfPDRFv939aK5iScdc1hCNilEmtXPdqoICnkOuZhY+IHAQVnDEAnunmfYxwSL12wsM1AlvJOi67hqCH/hzg4XTcmJVH1IJye5JQtzyzWIlerPdWKed/FFH1cL90T+CpCqINZprI3bG0NAnC4Wvr
+    ufoLicenseKey: QVRLMDlrci8vLy8vQUFBQUtNbUtHbE9mNWsydWo5d0ZpelZnR3ZzLzZXNGFod20rRGlkZ3FqNy9ycHRzS1pqOElvdGN6L1JoVnBlZ3ZqRithTjdORFRJY0M5Z1J0T0VFWXJ0RGJNRDQ0VnhVd1NFQWVXVFhhbm1sQlRuWDhtanVkSTZtWTVJcnJOTS9TMkppeUVDMUthSnZSQ1FDRTJiZmczMzRpR2tTVFJlUlJac0JWcnlCbWN0NE1QQnk2WUdCN254d3NQRTFzUmZReitqTGZZN2lpNlpscFZKVGErdWN4d3Y0QTFSSk8wK004MmpLYTJRVm9LeElSUXZhVWFXK0tPR0R6ck5pNDdjL3F5ZTBoTFpHTk1MS2JFUWtLQ0NadXI3am5JOUx3aXR0dmgya0RuM0k4S2xTUUVoNmR5VEk0R0pvRXZoT3VFblVQUXViQkFldVZ4cWMvcWJUWGNTNTJBOVlYeGRlL1lqNXM0UVd6b2EzZDFHc1E2Tzk=
+    delayedInitialization: 0
+    cameraDeviceModeSetting: -1
+    maxSimultaneousImageTargets: 1
+    maxSimultaneousObjectTargets: 1
+    useDelayedLoadingObjectTargets: 0
+    modelTargetRecoWhileExtendedTracked: 1
+    version: 8.5.9
+    eulaAcceptedVersions: '{"Values":["8.5"]}'
+  database:
+    disableModelExtraction: 0
+  videoBackground:
+    numDivisions: 2
+    videoBackgroundShader: {fileID: 4800000, guid: f40623b353e2f1943b1b3ba42975db7a, type: 3}
+    videoBackgroundEnabled: 1
+  deviceTracker:
+    autoInitTracker: 0
+    autoStartTracker: 0
+    arcoreRequirement: 0
+    autoImportArcore: 0
+  smartTerrain:
+    autoInitTracker: 0
+    autoStartTracker: 0
+  webcam:
+    deviceNameSetInEditor: 
+    turnOffWebCam: 0
+    renderTextureLayer: 30
